@@ -1,0 +1,23 @@
+{
+  "name": "okvehub-bot",
+  "version": "2.0.0",
+  "description": "Bot de gestion complet pour OkveHUB",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "@discordjs/rest": "^2.3.0",
+    "discord-api-types": "^0.37.97",
+    "dotenv": "^16.4.5",
+    "ms": "^2.1.3",
+    "node-cron": "^3.0.3",
+    "canvas": "^2.11.2",
+    "axios": "^1.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
